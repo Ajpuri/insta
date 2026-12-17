@@ -1,0 +1,11 @@
+Caption लिखने में 30 मिनट लग जाते हैं? ये prompt Save कर लो ☕
+
+Claude को सिर्फ़ 5 चीज़ें बताओ: Role, Topic, Audience, Tone और Format. फिर 3 hooks माँगो, सबसे अच्छा चुनो, और आख़िर में अपनी भाषा में थोड़ा edit कर दो.
+
+Prompt slide 4 पर है, अगली post पर try करो और बताओ कैसा caption बना.
+
+💬 Comment में "PROMPT" लिखो
+📌 Save करो, ताकि अगली बार ढूँढना न पड़े
+➕ Follow @theajaypuri, AI skills और freelancing की ऐसी ही आसान tips के लिए
+
+#ClaudeAI #AItools #InstagramTips #ContentCreator #HindiTips

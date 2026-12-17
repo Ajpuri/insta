@@ -1,0 +1,13 @@
+Claude या Gemini? सही जवाब है: दोनों, पर अलग-अलग काम के लिए 🤖⚡🤖
+
+मेरा तरीका:
+✍️ Claude से: लिखना और edit, लंबी PDF का summary, code के छोटे काम
+🔎 Gemini से: Google apps के साथ काम, image बनाना, ताज़ा search और places
+
+सबसे अच्छा तरीका? एक ही prompt दोनों में डालो और compare करो.
+
+💬 Comment में बताओ: आप Team Claude हो या Team Gemini, और किस काम के लिए?
+📌 Save करो और उस दोस्त को share करो जो AI सीख रहा है
+➕ Follow @theajaypuri, AI skills की आसान tips के लिए
+
+#ClaudeAI #GeminiAI #AItools #AISkills #HindiTips
